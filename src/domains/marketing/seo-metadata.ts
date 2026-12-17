@@ -10,6 +10,7 @@ import {
   seoFor,
   siteUrl,
 } from "./seo";
+import { keywordsFor } from "./seo-keywords";
 
 export function buildMetadata(locale: string, rest: string): Metadata {
   const lang = parseLocale(locale);
@@ -27,6 +28,7 @@ export function buildMetadata(locale: string, rest: string): Metadata {
     metadataBase: new URL(siteUrl()),
     title: seo.title,
     description: seo.description,
+    keywords: keywordsFor(lang),
     robots: seo.robots,
     alternates: {
       canonical: url,

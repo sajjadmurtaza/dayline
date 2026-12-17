@@ -15,6 +15,13 @@ import {
   siteUrl,
   switchLocale,
 } from "./seo";
+import { buildMetadata } from "./seo-metadata";
+import {
+  KEYWORD_LANGS,
+  KEYWORD_PAIRS,
+  keywordFor,
+  keywordsFor,
+} from "./seo-keywords";
 
 describe("siteUrl", () => {
   it("never uses the unrelated public dayline.vercel.app host", () => {
@@ -103,5 +110,52 @@ describe("hreflang and schema", () => {
     expect(breadcrumbs("en", "").length).toBe(1);
     expect(absoluteUrl("og.svg")).toBe(`${siteUrl()}/og.svg`);
     expect(absoluteUrl("/og.svg")).toBe(`${siteUrl()}/og.svg`);
+  });
+});
+
+describe("keyword packs", () => {
+  const nativeScriptLocales = ["ar", "ur", "ja", "hi", "bn", "ko", "zh", "ru"] as const;
+  const brandKeys = new Set(["brand"]);
+
+  it("covers every SupportedLocale × pair with non-empty native strings", () => {
+    expect(KEYWORD_LANGS).toEqual([...SUPPORTED_LOCALES]);
+    expect(KEYWORD_PAIRS.length).toBeGreaterThanOrEqual(8);
+    expect(KEYWORD_PAIRS.length).toBeLessThanOrEqual(12);
+
+    for (const pair of KEYWORD_PAIRS) {
+      for (const locale of SUPPORTED_LOCALES) {
+        const kw = keywordFor(locale, pair).trim();
+        expect(kw.length, `${pair.key}/${locale}`).toBeGreaterThan(0);
+        expect(keywordsFor(locale)).toContain(kw);
+      }
+    }
+  });
+
+  it("keeps non-English keywords mostly distinct from English (brand may match)", () => {
+    for (const pair of KEYWORD_PAIRS) {
+      if (brandKeys.has(pair.key)) continue;
+      for (const locale of SUPPORTED_LOCALES) {
+        if (locale === "en") continue;
+        expect(keywordFor(locale, pair) !== pair.en, `${pair.key}/${locale}`).toBe(true);
+      }
+      for (const locale of nativeScriptLocales) {
+        expect(/[^\u0000-\u007f]/.test(keywordFor(locale, pair)), `${pair.key}/${locale}`).toBe(
+          true,
+        );
+      }
+    }
+  });
+
+  it("injects locale keywords into buildMetadata", () => {
+    const previous = process.env.NEXT_PUBLIC_SITE_URL;
+    process.env.NEXT_PUBLIC_SITE_URL = "https://dayline.test";
+    try {
+      for (const locale of SUPPORTED_LOCALES) {
+        const meta = buildMetadata(locale, "");
+        expect(meta.keywords).toEqual(keywordsFor(locale));
+      }
+    } finally {
+      process.env.NEXT_PUBLIC_SITE_URL = previous;
+    }
   });
 });
