@@ -1,7 +1,7 @@
 {
   "today": {
     "title": "आज",
-    "unscheduled": "अभी समय नहीं",
+    "unscheduled": "आज पर नहीं",
     "pinnedNotes": "पिन किया",
     "nextEvent": "अगला: {title} {time} पर",
     "freeBlock": "सबसे लंबा खाली समय: {start}–{end}",
@@ -26,7 +26,7 @@
     },
     "summaryNowTask": "अभी: {title}",
     "summaryNowEvent": "आप {time} तक {title} में हैं",
-    "summaryNowFree": "इस पल कुछ निर्धारित नहीं है।",
+    "summaryNowFree": "खुला दिन। कुछ जोड़ें, या आराम करें।",
     "summaryNext": "अगला: {title} {time} पर",
     "summaryNextNone": "आज और कुछ निर्धारित नहीं है।",
     "summaryTimeUntil": "{title} तक {minutes} मिनट",
@@ -54,7 +54,7 @@
     "reserved": "रखा हुआ",
     "takenLine": "ये समय भरे हैं। बाकी दिन आपका है।",
     "yoursToday": "आज {minutes} मिनट आपके हैं",
-    "placeIt": "यहाँ रखें",
+    "placeIt": "आज पर रखें",
     "useThis": "यह समय लें",
     "leaveEverything": "जैसा है रहने दें",
     "placementFits": "{title} यहाँ आ जाता है। {minutes} मिनट मिले।",
@@ -78,20 +78,22 @@
     "refreshFeed": "फ़ीड ताज़ा करें",
     "importUpdated": "नई फ़ाइल आयात करें",
     "removeImported": "आयातित कैलेंडर हटाएँ",
-    "locationLabel": "जगह"
+    "locationLabel": "जगह",
+    "sampleDay": "यह एक नमूना दिन है ताकि रास्ता आज़मा सकें। जो तैयार है शुरू करें, या अपना कुछ जोड़ें।",
+    "dismissSample": "समझ गया"
   },
   "capture": {
-    "placeholder": "जो भी मन में हो, यहाँ लिख दें।",
-    "hint": "कार्य, इवेंट, नोट, विचार, रिमाइंडर — एक जगह।",
+    "placeholder": "मन में क्या है?",
+    "hint": "जोड़ें। तैयार होने पर आज में फिट कर सकते हैं।",
     "classifiedAs": "{kind} लगता है",
     "uncertainTime": "समय तय नहीं",
     "suggestedEstimate": "सुझाया अनुमान: ~{minutes} मि",
-    "confirm": "इसे रखें"
+    "confirm": "जोड़ें"
   },
   "inbox": {
     "title": "इनबॉक्स",
-    "empty": "इनबॉक्स साफ़ है। जब कुछ आए, आज से दर्ज करें।",
-    "dropHint": "निर्धारित करने के लिए आज पर रखें।"
+    "empty": "कुछ इंतज़ार में नहीं। आज से कैप्चर करें।",
+    "dropHint": "ये अभी आज पर नहीं। एक शुरू करें, या आज पर आज में फिट दबाएँ।"
   },
   "upcoming": {
     "title": "आने वाला",
@@ -186,7 +188,8 @@
     "stayWithThis": "इसी के साथ रहें। {time} तक खाली।",
     "stayWithThisOpen": "इसी के साथ रहें।",
     "stillWantThis": "आज भी यह चाहिए?",
-    "name": "Daymark"
+    "name": "Daymark",
+    "readNowNext": "अभी और अगला पढ़ें। वही शुरू करें, या जो अभी सूझा लिखें।"
   },
   "notices": {
     "conflict": "ये दो चीज़ें ओवरलैप कर रही हैं। कुछ विकल्प देखें?",
@@ -201,7 +204,8 @@
     "dismiss": "छिपाएँ"
   },
   "more": {
-    "title": "और"
+    "title": "और",
+    "intro": "भाषा, कैलेंडर, और अतिरिक्त औज़ार। नया नमूना दिन चाहिए तो डेमो रीसेट करें।"
   },
   "emptyDay": "आपका दिन खुला है। दिमाग़ में जो पहला ख्याल आए, उसे दर्ज करें।",
   "bookmarks": {

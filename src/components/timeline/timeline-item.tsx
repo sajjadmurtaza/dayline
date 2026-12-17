@@ -7,7 +7,7 @@ import { SessionMeter } from "@/components/session-meter";
 import { itemHeight } from "@/components/timeline/spine";
 import { occurrenceTone, toneIcon, TONE_OBJECT } from "@/components/timeline/tone";
 import { ReadOnlyEvent } from "@/components/external-event-detail";
-import { faceClass, isExternallyManagedEvent, isReservedLunch, showsCalendarIcon, timeFace } from "@/domains/planning/time-kinds";
+import { faceClass, isExternallyManagedEvent, showsCalendarIcon, timeFace } from "@/domains/planning/time-kinds";
 import type {
   AttentionPhase,
   DayNotice,
@@ -59,7 +59,6 @@ export function TimelineItem({
   const tone = occurrenceTone(occurrence);
   const face = task ? timeFace(task) : occurrence.event ? timeFace(occurrence.event) : null;
   const calendar = occurrence.event ? showsCalendarIcon(occurrence.event) : false;
-  const reserved = occurrence.event ? isReservedLunch(occurrence.event) : false;
   const minutes = minutesBetweenDates(occurrence.start, occurrence.end);
   const height = itemHeight(Math.max(minutes, live ? 50 : 20), live ? "current" : band);
   const over = Boolean(running && task?.estimatedMinutes && elapsed > task.estimatedMinutes);
@@ -102,7 +101,6 @@ export function TimelineItem({
           {occurrence.event?.title ?? task?.title}
           <span className="sr-only"> {bands(band === "current" ? "now" : band)}</span>
         </p>
-        {reserved ? <p className="type-caption mt-1">{today("reserved")}</p> : null}
         {occurrence.event?.participation === "tentative" ? (
           <p className="type-caption mt-1">{today("tentative")}</p>
         ) : null}

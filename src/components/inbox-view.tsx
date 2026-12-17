@@ -15,7 +15,7 @@ export function InboxView() {
     <div className="space-y-3">
       <div>
         <PageTitle>{t("title")}</PageTitle>
-        <p className="mt-0.5 type-caption">{t("dropHint")}</p>
+        <p className="mt-1 max-w-xl text-[15px] text-ink/75">{t("dropHint")}</p>
       </div>
       <QuickCapture showHint={false} />
       {unscheduled.length === 0 ? (

@@ -77,7 +77,7 @@ export function seedDemo(clock: Clock): StoreDocument {
     source: { kind: "local-rule", rule: "lunch" },
     start: atTime(day, 12, 30).toISOString(),
     end: atTime(day, 13, 30).toISOString(),
-    location: null,
+    location: "Home",
     conferenceUrl: null,
     description: "",
     flexibility: "fixed",
@@ -96,6 +96,23 @@ export function seedDemo(clock: Clock): StoreDocument {
     end: atTime(day, 15, 0).toISOString(),
     location: null,
     conferenceUrl: "https://meet.example.com/acme",
+    description: "Amira — walk through the slides, then questions.",
+    flexibility: "fixed",
+  };
+  const pickup: CalendarEvent = {
+    id: createId(),
+    kind: "event",
+    title: "School pickup",
+    createdAt: now,
+    updatedAt: now,
+    projectId: null,
+    areaId: "personal",
+    tags: [],
+    source: { kind: "local" },
+    start: atTime(day, 16, 30).toISOString(),
+    end: atTime(day, 17, 0).toISOString(),
+    location: "Gate B",
+    conferenceUrl: null,
     description: "",
     flexibility: "fixed",
   };
@@ -112,7 +129,7 @@ export function seedDemo(clock: Clock): StoreDocument {
     deadline: addDays(day, 2).toISOString(),
     deadlineKind: "due",
     priority: "high",
-    notes: "Need latest pricing and last meeting notes.",
+    notes: "Need last week's numbers and Amira's questions.",
     sometime: false,
   });
   const email = task(clock, {
@@ -146,18 +163,34 @@ export function seedDemo(clock: Clock): StoreDocument {
     sometime: true,
   });
 
+  const milk = task(clock, {
+    id: createId(),
+    title: "Buy milk on the way home",
+    projectId: null,
+    areaId: "personal",
+    status: "inbox",
+    estimatedMinutes: 15,
+    scheduledStart: null,
+    scheduledEnd: null,
+    deadline: atTime(day, 19, 0).toISOString(),
+    deadlineKind: "target",
+    priority: "normal",
+    notes: "",
+    sometime: false,
+  });
+
   const sticky: Note = {
     id: createId(),
     kind: "note",
-    title: "Annual pricing test",
-    body: "Test annual pricing with new customers.",
+    title: "Pharmacy closes at 7",
+    body: "Pick up the prescription before dinner.",
     createdAt: now,
     updatedAt: now,
-    projectId: project.id,
-    areaId: "work",
+    projectId: null,
+    areaId: "personal",
     tags: [],
     source: { kind: "local" },
-    noteType: "idea",
+    noteType: "remember",
     pinnedToday: true,
     linkedItemIds: [],
   };
@@ -167,6 +200,6 @@ export function seedDemo(clock: Clock): StoreDocument {
     ...store,
     seeded: true,
     projects: [project],
-    items: [standup, lunch, call, proposal, email, read, sticky],
+    items: [standup, lunch, call, pickup, proposal, email, milk, read, sticky],
   };
 }

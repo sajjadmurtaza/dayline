@@ -1,7 +1,7 @@
 {
   "today": {
     "title": "آج",
-    "unscheduled": "ابھی وقت نہیں",
+    "unscheduled": "آج پر نہیں",
     "pinnedNotes": "پن کیا ہوا",
     "nextEvent": "اگلا: {title} بوقت {time}",
     "freeBlock": "سب سے لمبا خالی وقت: {start}–{end}",
@@ -26,7 +26,7 @@
     },
     "summaryNowTask": "اب: {title}",
     "summaryNowEvent": "آپ {time} تک {title} میں ہیں",
-    "summaryNowFree": "اس لمحے کچھ طے نہیں ہے۔",
+    "summaryNowFree": "کھلا دن۔ کچھ شامل کریں، یا آرام کریں۔",
     "summaryNext": "اگلا: {title} بوقت {time}",
     "summaryNextNone": "آج اور کچھ طے نہیں ہے۔",
     "summaryTimeUntil": "{title} تک {minutes} منٹ",
@@ -54,7 +54,7 @@
     "reserved": "رکھا ہوا",
     "takenLine": "یہ وقت بھر چکے ہیں۔ باقی دن آپ کا ہے۔",
     "yoursToday": "آج {minutes} منٹ آپ کے ہیں",
-    "placeIt": "یہاں رکھیں",
+    "placeIt": "آج پر رکھیں",
     "useThis": "یہ وقت لیں",
     "leaveEverything": "جیسے ہے ویسے چھوڑ دیں",
     "placementFits": "{title} یہاں آتا ہے۔ {minutes} منٹ مل گئے۔",
@@ -78,20 +78,22 @@
     "refreshFeed": "فیڈ تازہ کریں",
     "importUpdated": "نئی فائل درآمد کریں",
     "removeImported": "درآمد شدہ کیلنڈر ہٹائیں",
-    "locationLabel": "جگہ"
+    "locationLabel": "جگہ",
+    "sampleDay": "یہ ایک نمونہ دن ہے تاکہ راستہ آزما سکیں۔ جو تیار ہے شروع کریں، یا اپنا کچھ لکھیں۔",
+    "dismissSample": "سمجھ گیا"
   },
   "capture": {
-    "placeholder": "جو بھی ذہن میں ہو، یہاں لکھیں۔",
-    "hint": "کام، تقریب، نوٹ، خیال، یاددہانی — ایک جگہ۔",
+    "placeholder": "ذہن میں کیا ہے؟",
+    "hint": "شامل کریں۔ جب تیار ہوں تو آج میں فٹ کر سکتے ہیں۔",
     "classifiedAs": "{kind} لگتا ہے",
     "uncertainTime": "وقت متعین نہیں",
     "suggestedEstimate": "تجویز کردہ تخمینہ: ~{minutes} منٹ",
-    "confirm": "اسے رکھیں"
+    "confirm": "شامل کریں"
   },
   "inbox": {
     "title": "ان باکس",
-    "empty": "ان باکس خالی ہے۔ جب کچھ آئے، آج سے لکھ لیں۔",
-    "dropHint": "شیڈول کرنے کے لیے آج پر رکھیں۔"
+    "empty": "کچھ انتظار میں نہیں۔ آج سے کیپچر کریں۔",
+    "dropHint": "یہ ابھی آج پر نہیں۔ ایک شروع کریں، یا آج پر آج میں فٹ دبائیں۔"
   },
   "upcoming": {
     "title": "آنے والا",
@@ -186,7 +188,8 @@
     "stayWithThis": "اسی کے ساتھ رہیں۔ {time} تک خالی۔",
     "stayWithThisOpen": "اسی کے ساتھ رہیں۔",
     "stillWantThis": "آج بھی یہ چاہیے؟",
-    "name": "Daymark"
+    "name": "Daymark",
+    "readNowNext": "اب اور اگلا پڑھیں۔ وہ شروع کریں، یا جو ابھی دماغ میں آیا لکھیں۔"
   },
   "notices": {
     "conflict": "یہ دو چیزیں اوورلیپ ہو رہی ہیں۔ کچھ اختیارات دیکھیں؟",
@@ -201,7 +204,8 @@
     "dismiss": "چھپائیں"
   },
   "more": {
-    "title": "مزید"
+    "title": "مزید",
+    "intro": "زبان، کیلنڈر، اور اضافی ٹولز۔ تازہ نمونہ دن کے لیے ڈیمو ری سیٹ کریں۔"
   },
   "emptyDay": "آپ کا دن کھلا ہے۔ دماغ میں جو پہلی بات آئے، اسے لکھ لیں۔",
   "bookmarks": {

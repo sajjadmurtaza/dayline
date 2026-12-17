@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { DEFAULT_LOCALE, SUPPORTED_LOCALES } from "@/i18n/config";
+import { DEFAULT_LOCALE, SUPPORTED_LOCALES, htmlLang } from "@/i18n/config";
 import { FAQS, INDEXABLE_RESTS } from "./seo-copy";
 import {
   OG_LOCALE,
@@ -63,7 +63,10 @@ describe("seoFor", () => {
 describe("hreflang and schema", () => {
   it("emits reciprocal alternates for every supported locale", () => {
     const alts = alternateUrls("/de/inbox");
-    expect(alts.map((item) => item.hreflang).sort()).toEqual([...SUPPORTED_LOCALES].sort());
+    expect(alts.map((item) => item.hreflang).sort()).toEqual(
+      [...SUPPORTED_LOCALES].map(htmlLang).sort(),
+    );
+    expect(alts.find((item) => item.locale === "zh")?.hreflang).toBe("zh-Hans");
     expect(alts.every((item) => item.href.startsWith(siteUrl()))).toBe(true);
     expect(alts.find((item) => item.locale === "en")?.href).toBe(`${siteUrl()}/en/inbox`);
     expect(Object.keys(OG_LOCALE).sort()).toEqual([...SUPPORTED_LOCALES].sort());

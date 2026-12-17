@@ -1,7 +1,7 @@
 {
   "today": {
     "title": "Today",
-    "unscheduled": "Needs a place",
+    "unscheduled": "Not on today",
     "pinnedNotes": "Pinned",
     "nextEvent": "Next: {title} at {time}",
     "freeBlock": "Largest free block: {start}–{end}",
@@ -26,7 +26,7 @@
     },
     "summaryNowTask": "Now: {title}",
     "summaryNowEvent": "You are in {title} until {time}",
-    "summaryNowFree": "Nothing is scheduled at this moment.",
+    "summaryNowFree": "Open day. Add something, or rest.",
     "summaryNext": "Next: {title} at {time}",
     "summaryNextNone": "Nothing else is scheduled today.",
     "summaryTimeUntil": "{minutes} minutes until {title}",
@@ -44,7 +44,9 @@
     "reserved": "Reserved",
     "takenLine": "These times are taken. The rest is yours.",
     "yoursToday": "{minutes} min is yours today",
-    "placeIt": "Place it",
+    "sampleDay": "This is a sample day so you can try the path. Start what is ready, or add something of yours.",
+    "dismissSample": "Got it",
+    "placeIt": "Put it on today",
     "useThis": "Use this",
     "leaveEverything": "Leave everything",
     "placementFits": "{title} fits here. You gained {minutes} minutes.",
@@ -81,17 +83,17 @@
     "locationLabel": "Location"
   },
   "capture": {
-    "placeholder": "Put anything in your head here.",
-    "hint": "Task, event, note, idea, reminder — one place.",
+    "placeholder": "What’s on your mind?",
+    "hint": "Add it. You can fit it into today when you’re ready.",
     "classifiedAs": "Looks like a {kind}",
     "uncertainTime": "Time not set",
     "suggestedEstimate": "Suggested estimate: ~{minutes} min",
-    "confirm": "Place this"
+    "confirm": "Add"
   },
   "inbox": {
     "title": "Inbox",
-    "empty": "Inbox is clear. Capture something from Today when it appears.",
-    "dropHint": "Place on Today to schedule."
+    "empty": "Nothing waiting. Capture from Today.",
+    "dropHint": "These are not on today yet. Start one, or tap Fit into today on Today."
   },
   "upcoming": {
     "title": "Upcoming",
@@ -186,7 +188,8 @@
     "freeUntil": "Free until {time}.",
     "stayWithThis": "Stay with this. Free until {time}.",
     "stayWithThisOpen": "Stay with this.",
-    "stillWantThis": "Still want this today?"
+    "stillWantThis": "Still want this today?",
+    "readNowNext": "Read now and next. Start that, or add whatever just appeared."
   },
   "notices": {
     "conflict": "These two things overlap. Want to see some options?",
@@ -201,7 +204,8 @@
     "dismiss": "Dismiss"
   },
   "more": {
-    "title": "More"
+    "title": "More",
+    "intro": "Language, calendars, and extra tools. Reset demo if you want a fresh sample day."
   },
   "bookmarks": {
     "title": "Bookmarks",

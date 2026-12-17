@@ -1,7 +1,7 @@
 {
   "today": {
     "title": "اليوم",
-    "unscheduled": "بلا موعد",
+    "unscheduled": "ليست على اليوم",
     "pinnedNotes": "مثبّت",
     "nextEvent": "التالي: {title} عند {time}",
     "freeBlock": "أطول وقت فارغ: {start}–{end}",
@@ -26,7 +26,7 @@
     },
     "summaryNowTask": "الآن: {title}",
     "summaryNowEvent": "أنت في {title} حتى {time}",
-    "summaryNowFree": "لا شيء مجدول في هذه اللحظة.",
+    "summaryNowFree": "يوم مفتوح. أضف شيئاً، أو استرح.",
     "summaryNext": "التالي: {title} عند {time}",
     "summaryNextNone": "لا شيء آخر مجدول اليوم.",
     "summaryTimeUntil": "{minutes} دقيقة حتى {title}",
@@ -54,7 +54,7 @@
     "reserved": "محجوز",
     "takenLine": "هذه الأوقات مشغولة. باقي اليوم لك.",
     "yoursToday": "{minutes} دقيقة لك اليوم",
-    "placeIt": "ضعه هنا",
+    "placeIt": "ضعها على اليوم",
     "useThis": "استخدم هذا الوقت",
     "leaveEverything": "اتركه كما هو",
     "placementFits": "{title} يناسب هنا. ربحت {minutes} دقيقة.",
@@ -78,20 +78,22 @@
     "refreshFeed": "حدّث الرابط",
     "importUpdated": "استورد ملفًا أحدث",
     "removeImported": "أزل التقويم المستورد",
-    "locationLabel": "المكان"
+    "locationLabel": "المكان",
+    "sampleDay": "هذا يوم تجريبي حتى تجرب المسار. ابدأ ما هو جاهز، أو أضف شيئاً من عندك.",
+    "dismissSample": "حسناً"
   },
   "capture": {
-    "placeholder": "اكتب هنا ما يدور في ذهنك.",
-    "hint": "مهمة، حدث، ملاحظة، فكرة، تذكير — مكان واحد.",
+    "placeholder": "ما الذي في ذهنك؟",
+    "hint": "أضفها. يمكنك إدخالها في اليوم عندما تكون جاهزاً.",
     "classifiedAs": "يبدو كـ {kind}",
     "uncertainTime": "لم يُحدد الوقت",
     "suggestedEstimate": "تقدير مقترح: ~{minutes} د",
-    "confirm": "ضعه في مكانه"
+    "confirm": "إضافة"
   },
   "inbox": {
     "title": "الوارد",
-    "empty": "الوارد فارغ. التقط شيئًا من اليوم عندما يظهر.",
-    "dropHint": "ضعه على اليوم لجدولته."
+    "empty": "لا شيء بالانتظار. التقط من اليوم.",
+    "dropHint": "هذه ليست على اليوم بعد. ابدأ واحدة، أو اضغط أدخلها في اليوم من شاشة اليوم."
   },
   "upcoming": {
     "title": "القادم",
@@ -186,7 +188,8 @@
     "stayWithThis": "ابقَ مع هذا. حر حتى {time}.",
     "stayWithThisOpen": "ابقَ مع هذا.",
     "stillWantThis": "ما زلت تريده اليوم؟",
-    "name": "دايمارك"
+    "name": "دايمارك",
+    "readNowNext": "اقرأ الآن والتالي. ابدأ بذلك، أو أضف ما ظهر للتو."
   },
   "notices": {
     "conflict": "هذان الأمران يتداخلان. هل تريد رؤية بعض الخيارات؟",
@@ -201,7 +204,8 @@
     "dismiss": "إخفاء"
   },
   "more": {
-    "title": "المزيد"
+    "title": "المزيد",
+    "intro": "اللغة والتقويمات وأدوات إضافية. أعد ضبط العرض إن أردت يوماً نموذجياً جديداً."
   },
   "emptyDay": "يومك مفتوح. التقط أول ما في ذهنك.",
   "bookmarks": {

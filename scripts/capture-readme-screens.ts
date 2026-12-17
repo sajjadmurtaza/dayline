@@ -147,8 +147,8 @@ async function main() {
       path: "/en",
       name: "07-today-plan",
       after: async (p) => {
-        await p.getByRole("button", { name: "Plan my day" }).click();
-        await p.getByText("Suggested placements").waitFor({ timeout: 8000 });
+        await p.getByRole("button", { name: "Fit into today" }).click();
+        await p.getByText("Plan applied").waitFor({ timeout: 8000 });
         await p.waitForTimeout(300);
       },
     });

@@ -1,7 +1,7 @@
 {
   "today": {
     "title": "আজ",
-    "unscheduled": "এখনও সময় নেই",
+    "unscheduled": "আজকে নেই",
     "pinnedNotes": "পিন করা",
     "nextEvent": "পরবর্তী: {title} {time}-এ",
     "freeBlock": "সবচেয়ে লম্বা ফাঁকা সময়: {start}–{end}",
@@ -26,7 +26,7 @@
     },
     "summaryNowTask": "এখন: {title}",
     "summaryNowEvent": "আপনি {time} পর্যন্ত {title}-এ আছেন",
-    "summaryNowFree": "এই মুহূর্তে কিছু নির্ধারিত নেই।",
+    "summaryNowFree": "খোলা দিন। কিছু যোগ করুন, বা বিশ্রাম নিন।",
     "summaryNext": "পরবর্তী: {title} {time}-এ",
     "summaryNextNone": "আজ আর কিছু নির্ধারিত নেই।",
     "summaryTimeUntil": "{title} পর্যন্ত {minutes} মিনিট",
@@ -54,7 +54,7 @@
     "reserved": "ধরা আছে",
     "takenLine": "এই সময় ভরা। বাকি দিনটা আপনার।",
     "yoursToday": "আজ {minutes} মিনিট আপনার",
-    "placeIt": "এখানে রাখুন",
+    "placeIt": "আজে রাখুন",
     "useThis": "এই সময় নিন",
     "leaveEverything": "যেমন আছে থাক",
     "placementFits": "{title} এখানে বসে। {minutes} মিনিট পাওয়া গেল।",
@@ -78,20 +78,22 @@
     "refreshFeed": "ফিড নতুন করুন",
     "importUpdated": "নতুন ফাইল আনুন",
     "removeImported": "আনা ক্যালেন্ডার সরিয়ে দিন",
-    "locationLabel": "জায়গা"
+    "locationLabel": "জায়গা",
+    "sampleDay": "এটি একটি নমুনা দিন, পথটা চেষ্টা করার জন্য। যা প্রস্তুত তা শুরু করুন, বা নিজের কিছু যোগ করুন।",
+    "dismissSample": "বুঝেছি"
   },
   "capture": {
-    "placeholder": "মনে যা আছে, এখানে লিখে রাখুন।",
-    "hint": "কাজ, ইভেন্ট, নোট, ধারণা, রিমাইন্ডার — এক জায়গা।",
+    "placeholder": "মনে কী আছে?",
+    "hint": "যোগ করুন। প্রস্তুত হলে আজকের দিনে ফিট করতে পারবেন।",
     "classifiedAs": "{kind} মনে হচ্ছে",
     "uncertainTime": "সময় সেট করা হয়নি",
     "suggestedEstimate": "প্রস্তাবিত অনুমান: ~{minutes} মি",
-    "confirm": "এটি রাখুন"
+    "confirm": "যোগ করুন"
   },
   "inbox": {
     "title": "ইনবক্স",
-    "empty": "ইনবক্স খালি। আজ থেকে কিছু ধরুন, যখন মনে আসে।",
-    "dropHint": "সময় নির্ধারণ করতে আজে রাখুন।"
+    "empty": "কিছু অপেক্ষা করছে না। আজ থেকে ক্যাপচার করুন।",
+    "dropHint": "এগুলো এখনও আজে নেই। একটি শুরু করুন, বা আজে আজে ফিট চাপুন।"
   },
   "upcoming": {
     "title": "আসন্ন",
@@ -186,7 +188,8 @@
     "stayWithThis": "এটার সঙ্গে থাকুন। {time} পর্যন্ত খালি।",
     "stayWithThisOpen": "এটার সঙ্গে থাকুন।",
     "stillWantThis": "আজও কি এটা চান?",
-    "name": "Daymark"
+    "name": "Daymark",
+    "readNowNext": "এখন এবং পরেরটা পড়ুন। সেটা শুরু করুন, বা যা মাথায় এল লিখুন।"
   },
   "notices": {
     "conflict": "এই দুটো জিনিস ওভারল্যাপ করছে। কিছু বিকল্প দেখবেন?",
@@ -201,7 +204,8 @@
     "dismiss": "লুকান"
   },
   "more": {
-    "title": "আরও"
+    "title": "আরও",
+    "intro": "ভাষা, ক্যালেন্ডার, এবং অতিরিক্ত টুল। নতুন নমুনা দিন চাইলে ডেমো রিসেট করুন।"
   },
   "emptyDay": "আপনার দিন খোলা। মাথায় যা প্রথম আসে, তা ধরে রাখুন।",
   "bookmarks": {

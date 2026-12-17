@@ -18,6 +18,8 @@
     "test:unit": "vitest run",
     "test:coverage": "vitest run --coverage",
     "validate:i18n": "tsx --tsconfig tsconfig.json scripts/validate-i18n.ts",
+    "test:seo": "vitest run src/domains/marketing/seo.test.ts",
+    "validate:seo": "vitest run src/domains/marketing/seo.test.ts",
     "capture:readme": "tsx --tsconfig tsconfig.json scripts/capture-readme-screens.ts",
     "verify": "npm run format:check && npm run lint && npm run typecheck && npm run test && npm run validate:i18n && npm run build"
   },

@@ -1,7 +1,7 @@
 {
   "today": {
     "title": "Heute",
-    "unscheduled": "Noch ohne Uhrzeit",
+    "unscheduled": "Noch nicht heute",
     "pinnedNotes": "Angeheftet",
     "nextEvent": "Als Nächstes: {title} um {time}",
     "freeBlock": "Längste freie Zeit: {start}–{end}",
@@ -26,7 +26,7 @@
     },
     "summaryNowTask": "Jetzt: {title}",
     "summaryNowEvent": "Du bist in {title} bis {time}",
-    "summaryNowFree": "Gerade ist nichts geplant.",
+    "summaryNowFree": "Offener Tag. Etwas hinzufügen oder ruhen.",
     "summaryNext": "Als Nächstes: {title} um {time}",
     "summaryNextNone": "Heute ist sonst nichts geplant.",
     "summaryTimeUntil": "{minutes} Minuten bis {title}",
@@ -54,7 +54,7 @@
     "reserved": "Belegt",
     "takenLine": "Diese Zeiten sind belegt. Der Rest des Tages gehört dir.",
     "yoursToday": "{minutes} Min. gehören dir heute",
-    "placeIt": "Hierhin legen",
+    "placeIt": "Auf heute legen",
     "useThis": "Diese Zeit nehmen",
     "leaveEverything": "So lassen",
     "placementFits": "{title} passt hierher. Du gewinnst {minutes} Minuten.",
@@ -78,20 +78,22 @@
     "refreshFeed": "Abo aktualisieren",
     "importUpdated": "Neuere Datei importieren",
     "removeImported": "Importierten Kalender entfernen",
-    "locationLabel": "Ort"
+    "locationLabel": "Ort",
+    "sampleDay": "Das ist ein Beispieltag zum Ausprobieren. Starte, was bereit ist, oder füge etwas Eigenes hinzu.",
+    "dismissSample": "Verstanden"
   },
   "capture": {
-    "placeholder": "Schreib hier rein, was dir durch den Kopf geht.",
-    "hint": "Aufgabe, Termin, Notiz, Idee, Erinnerung — ein Ort.",
+    "placeholder": "Was geht dir durch den Kopf?",
+    "hint": "Hinzufügen. Du kannst es später in den Tag einpassen.",
     "classifiedAs": "Sieht aus wie {kind}",
     "uncertainTime": "Keine Zeit gesetzt",
     "suggestedEstimate": "Vorgeschätzte Dauer: ~{minutes} Min.",
-    "confirm": "Hier platzieren"
+    "confirm": "Hinzufügen"
   },
   "inbox": {
     "title": "Posteingang",
-    "empty": "Posteingang ist leer. Erfasse etwas von Heute, wenn es auftaucht.",
-    "dropHint": "Auf Heute legen, um zu planen."
+    "empty": "Nichts wartet. Erfassen auf Heute.",
+    "dropHint": "Diese stehen noch nicht auf Heute. Starte eins, oder tippe auf Heute „In den Tag einpassen“."
   },
   "upcoming": {
     "title": "Demnächst",
@@ -186,7 +188,8 @@
     "stayWithThis": "Bleib dabei. Frei bis {time}.",
     "stayWithThisOpen": "Bleib dabei.",
     "stillWantThis": "Willst du das heute noch?",
-    "name": "Daymark"
+    "name": "Daymark",
+    "readNowNext": "Lies Jetzt und Als Nächstes. Starte das, oder schreib auf, was gerade auftaucht."
   },
   "notices": {
     "conflict": "Diese zwei Dinge überlappen. Optionen ansehen?",
@@ -201,7 +204,8 @@
     "dismiss": "Ausblenden"
   },
   "more": {
-    "title": "Mehr"
+    "title": "Mehr",
+    "intro": "Sprache, Kalender und extra Werkzeuge. Demo zurücksetzen für einen neuen Beispieltag."
   },
   "emptyDay": "Dein Tag ist offen. Erfasse das Erste, das dir einfällt.",
   "bookmarks": {

@@ -1,7 +1,7 @@
 {
   "today": {
     "title": "Bugün",
-    "unscheduled": "Saati yok",
+    "unscheduled": "Bugünde değil",
     "pinnedNotes": "Sabitlenmiş",
     "nextEvent": "Sıradaki: {time} itibarıyla {title}",
     "freeBlock": "En uzun boşluk: {start}–{end}",
@@ -26,7 +26,7 @@
     },
     "summaryNowTask": "Şimdi: {title}",
     "summaryNowEvent": "{time} kadar {title} içindesin",
-    "summaryNowFree": "Şu anda planlanmış bir şey yok.",
+    "summaryNowFree": "Açık gün. Bir şey ekle veya dinlen.",
     "summaryNext": "Sıradaki: {time} itibarıyla {title}",
     "summaryNextNone": "Bugün başka bir şey planlanmamış.",
     "summaryTimeUntil": "{title} için {minutes} dakika",
@@ -54,7 +54,7 @@
     "reserved": "Ayrılmış",
     "takenLine": "Bu saatler dolu. Günün kalanı senin.",
     "yoursToday": "Bugün {minutes} dk senin",
-    "placeIt": "Buraya koy",
+    "placeIt": "Bugüne koy",
     "useThis": "Bu zamanı kullan",
     "leaveEverything": "Olduğu gibi bırak",
     "placementFits": "{title} buraya sığıyor. {minutes} dakika kazandın.",
@@ -78,20 +78,22 @@
     "refreshFeed": "Akışı yenile",
     "importUpdated": "Yeni dosyayı içe aktar",
     "removeImported": "İçe aktarılan takvimi kaldır",
-    "locationLabel": "Yer"
+    "locationLabel": "Yer",
+    "sampleDay": "Bu, yolu denemeniz için örnek bir gün. Hazır olanı başlatın veya kendinizden bir şey ekleyin.",
+    "dismissSample": "Tamam"
   },
   "capture": {
-    "placeholder": "Aklındakini buraya yaz.",
-    "hint": "Görev, etkinlik, not, fikir, anımsatıcı — tek yer.",
+    "placeholder": "Aklında ne var?",
+    "hint": "Ekle. Hazır olunca güne sığdırabilirsin.",
     "classifiedAs": "{kind} gibi duruyor",
     "uncertainTime": "Saat ayarlanmadı",
     "suggestedEstimate": "Önerilen tahmin: ~{minutes} dk",
-    "confirm": "Bunu yerleştir"
+    "confirm": "Ekle"
   },
   "inbox": {
     "title": "Gelen kutusu",
-    "empty": "Gelen kutusu boş. Aklına gelince Bugün'den kaydet.",
-    "dropHint": "Planlamak için Bugün'e koy."
+    "empty": "Bekleyen yok. Bugün’den yakala.",
+    "dropHint": "Bunlar henüz bugünde değil. Birini başlat, veya Bugün’de Güne sığdır’a bas."
   },
   "upcoming": {
     "title": "Yaklaşan",
@@ -186,7 +188,8 @@
     "stayWithThis": "Bununla kal. {time} kadar boş.",
     "stayWithThisOpen": "Bununla kal.",
     "stillWantThis": "Bunu bugün hâlâ istiyor musun?",
-    "name": "Daymark"
+    "name": "Daymark",
+    "readNowNext": "Şimdi ve sıradakini okuyun. Onu başlatın veya aklınıza geleni ekleyin."
   },
   "notices": {
     "conflict": "Bu iki şey çakışıyor. Birkaç seçeneğe bakmak ister misin?",
@@ -201,7 +204,8 @@
     "dismiss": "Gizle"
   },
   "more": {
-    "title": "Daha fazla"
+    "title": "Daha fazla",
+    "intro": "Dil, takvimler ve ekstra araçlar. Taze örnek gün için demoyu sıfırla."
   },
   "emptyDay": "Günün açık. Aklındaki ilk şeyi kaydet.",
   "bookmarks": {

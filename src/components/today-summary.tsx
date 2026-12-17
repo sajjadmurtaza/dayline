@@ -29,25 +29,24 @@ export function TodaySummary({ snapshot }: { snapshot: DaySnapshot }) {
     nowLine = t("summaryNowFree");
   }
 
-  const follow =
-    nextItem && snapshot.minutesFree != null
-      ? t("summaryTimeUntil", { minutes: snapshot.minutesFree, title: nextTitle ?? "" })
-      : nextItem
-        ? t("summaryNext", {
-            title: nextTitle ?? "",
-            time: formatTime(nextItem.start, locale),
-          })
-        : t("summaryNextNone");
+  const nextLine = nextItem
+    ? t("summaryNext", {
+        title: nextTitle ?? "",
+        time: formatTime(nextItem.start, locale),
+      })
+    : t("summaryNextNone");
 
   return (
     <div className="space-y-1" suppressHydrationWarning>
-      {snapshot.usableMinutes > 0 ? (
-        <p className="type-title">{t("yoursToday", { minutes: snapshot.usableMinutes })}</p>
+      {nowItem ? (
+        <>
+          <p className="type-title">{nowLine}</p>
+          <p className="type-companion text-ink/80">{nextLine}</p>
+        </>
       ) : (
-        <p className="type-title">{nowLine}</p>
+        <p className="type-title">{nextItem ? nextLine : nowLine}</p>
       )}
       {snapshot.externalCalendar ? <p className="type-caption">{t("takenLine")}</p> : null}
-      <p className="type-companion text-ink/80">{follow}</p>
     </div>
   );
 }

@@ -1,7 +1,7 @@
 {
   "today": {
     "title": "Aujourd'hui",
-    "unscheduled": "Sans horaire",
+    "unscheduled": "Pas encore aujourd’hui",
     "pinnedNotes": "Épinglé",
     "nextEvent": "Ensuite : {title} à {time}",
     "freeBlock": "Plus long moment libre : {start}–{end}",
@@ -26,7 +26,7 @@
     },
     "summaryNowTask": "Maintenant : {title}",
     "summaryNowEvent": "Tu es dans {title} jusqu'à {time}",
-    "summaryNowFree": "Rien n'est prévu pour le moment.",
+    "summaryNowFree": "Journée ouverte. Ajoute quelque chose, ou repose-toi.",
     "summaryNext": "Ensuite : {title} à {time}",
     "summaryNextNone": "Rien d'autre n'est prévu aujourd'hui.",
     "summaryTimeUntil": "{minutes} minutes jusqu'à {title}",
@@ -54,7 +54,7 @@
     "reserved": "Réservé",
     "takenLine": "Ces horaires sont pris. Le reste de la journée est à toi.",
     "yoursToday": "{minutes} min sont à toi aujourd’hui",
-    "placeIt": "Le mettre ici",
+    "placeIt": "Mettre sur aujourd’hui",
     "useThis": "Prendre ce créneau",
     "leaveEverything": "Laisser comme ça",
     "placementFits": "{title} tient ici. Tu gagnes {minutes} minutes.",
@@ -78,20 +78,22 @@
     "refreshFeed": "Actualiser le flux",
     "importUpdated": "Importer un fichier plus récent",
     "removeImported": "Retirer le calendrier importé",
-    "locationLabel": "Lieu"
+    "locationLabel": "Lieu",
+    "sampleDay": "C’est une journée d’exemple pour essayer le chemin. Commence ce qui est prêt, ou ajoute quelque chose à toi.",
+    "dismissSample": "Compris"
   },
   "capture": {
-    "placeholder": "Écris ici ce qui te passe par la tête.",
-    "hint": "Tâche, événement, note, idée, rappel — un seul endroit.",
+    "placeholder": "Qu’as-tu en tête ?",
+    "hint": "Ajoute-le. Tu pourras l’insérer dans la journée plus tard.",
     "classifiedAs": "On dirait {kind}",
     "uncertainTime": "Heure non définie",
     "suggestedEstimate": "Estimation suggérée : ~{minutes} min",
-    "confirm": "Placer ceci"
+    "confirm": "Ajouter"
   },
   "inbox": {
     "title": "Boîte de réception",
-    "empty": "La boîte de réception est vide. Capture quelque chose depuis Aujourd'hui quand ça apparaît.",
-    "dropHint": "Place sur Aujourd'hui pour planifier."
+    "empty": "Rien en attente. Capture depuis Aujourd’hui.",
+    "dropHint": "Ce n’est pas encore sur aujourd’hui. Commence-en un, ou appuie sur Insérer aujourd’hui."
   },
   "upcoming": {
     "title": "À venir",
@@ -186,7 +188,8 @@
     "stayWithThis": "Reste avec ça. Libre jusqu'à {time}.",
     "stayWithThisOpen": "Reste avec ça.",
     "stillWantThis": "Tu veux encore ça aujourd'hui ?",
-    "name": "Daymark"
+    "name": "Daymark",
+    "readNowNext": "Lis maintenant et ensuite. Commence ça, ou ajoute ce qui vient d’apparaître."
   },
   "notices": {
     "conflict": "Ces deux choses se chevauchent. Voir quelques options ?",
@@ -201,7 +204,8 @@
     "dismiss": "Masquer"
   },
   "more": {
-    "title": "Plus"
+    "title": "Plus",
+    "intro": "Langue, calendriers et outils en plus. Réinitialise la démo pour un jour d’exemple neuf."
   },
   "emptyDay": "Ta journée est ouverte. Capture la première chose qui te vient à l'esprit.",
   "bookmarks": {

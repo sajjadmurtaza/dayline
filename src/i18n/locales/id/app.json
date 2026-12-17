@@ -1,7 +1,7 @@
 {
   "today": {
     "title": "Hari ini",
-    "unscheduled": "Belum ada waktu",
+    "unscheduled": "Belum di hari ini",
     "pinnedNotes": "Disematkan",
     "nextEvent": "Berikutnya: {title} pukul {time}",
     "freeBlock": "Waktu kosong terpanjang: {start}–{end}",
@@ -26,7 +26,7 @@
     },
     "summaryNowTask": "Sekarang: {title}",
     "summaryNowEvent": "Kamu sedang di {title} sampai {time}",
-    "summaryNowFree": "Tidak ada yang dijadwalkan saat ini.",
+    "summaryNowFree": "Hari terbuka. Tambah sesuatu, atau istirahat.",
     "summaryNext": "Berikutnya: {title} pukul {time}",
     "summaryNextNone": "Tidak ada lagi yang dijadwalkan hari ini.",
     "summaryTimeUntil": "{minutes} menit sampai {title}",
@@ -54,7 +54,7 @@
     "reserved": "Sudah diisi",
     "takenLine": "Waktu ini sudah terisi. Sisa hari ini milikmu.",
     "yoursToday": "{minutes} menit milikmu hari ini",
-    "placeIt": "Taruh di sini",
+    "placeIt": "Masukkan ke hari ini",
     "useThis": "Pakai waktu ini",
     "leaveEverything": "Biarkan seperti ini",
     "placementFits": "{title} muat di sini. Kamu dapat {minutes} menit.",
@@ -78,20 +78,22 @@
     "refreshFeed": "Segarkan umpan",
     "importUpdated": "Impor berkas yang lebih baru",
     "removeImported": "Hapus kalender yang diimpor",
-    "locationLabel": "Tempat"
+    "locationLabel": "Tempat",
+    "sampleDay": "Ini hari contoh supaya Anda bisa mencoba alurnya. Mulai yang siap, atau tambahkan milik Anda.",
+    "dismissSample": "Mengerti"
   },
   "capture": {
-    "placeholder": "Tulis di sini apa yang ada di pikiran.",
-    "hint": "Tugas, acara, catatan, ide, pengingat — satu tempat.",
+    "placeholder": "Apa yang ada di pikiran?",
+    "hint": "Tambahkan. Anda bisa memasukkannya ke hari ini nanti.",
     "classifiedAs": "Sepertinya {kind}",
     "uncertainTime": "Waktu belum diatur",
     "suggestedEstimate": "Perkiraan yang disarankan: ~{minutes} mnt",
-    "confirm": "Tempatkan ini"
+    "confirm": "Tambah"
   },
   "inbox": {
     "title": "Kotak masuk",
-    "empty": "Kotak masuk kosong. Tangkap sesuatu dari Hari ini saat muncul.",
-    "dropHint": "Letakkan di Hari ini untuk menjadwalkan."
+    "empty": "Tidak ada yang menunggu. Tangkap dari Hari ini.",
+    "dropHint": "Ini belum di hari ini. Mulai satu, atau ketuk Masukkan ke hari ini."
   },
   "upcoming": {
     "title": "Mendatang",
@@ -186,7 +188,8 @@
     "stayWithThis": "Tetap dengan ini. Kosong sampai {time}.",
     "stayWithThisOpen": "Tetap dengan ini.",
     "stillWantThis": "Masih ingin ini hari ini?",
-    "name": "Daymark"
+    "name": "Daymark",
+    "readNowNext": "Baca sekarang dan berikutnya. Mulai itu, atau tulis yang baru muncul."
   },
   "notices": {
     "conflict": "Dua hal ini tumpang tindih. Mau lihat beberapa pilihan?",
@@ -201,7 +204,8 @@
     "dismiss": "Tutup"
   },
   "more": {
-    "title": "Lainnya"
+    "title": "Lainnya",
+    "intro": "Bahasa, kalender, dan alat tambahan. Reset demo untuk hari contoh yang baru."
   },
   "emptyDay": "Harimu terbuka. Tangkap hal pertama yang ada di pikiran.",
   "bookmarks": {

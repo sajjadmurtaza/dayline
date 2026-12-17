@@ -102,7 +102,7 @@ export function alternateUrls(pathname: string): {
   const rest = restPath(pathname);
   return SUPPORTED_LOCALES.map((locale) => ({
     locale,
-    hreflang: locale,
+    hreflang: htmlLang(locale),
     href: absoluteUrl(localePath(locale, rest)),
   }));
 }
@@ -137,7 +137,7 @@ export function jsonLd(pathname: string): Record<string, unknown> {
       "@type": "WebSite",
       name: "Dayline",
       url: siteUrl(),
-      inLanguage: [...SUPPORTED_LOCALES],
+      inLanguage: SUPPORTED_LOCALES.map(htmlLang),
       description: HOME_COPY[seo.lang].description,
       publisher: { "@type": "Organization", name: "Dayline", url: siteUrl() },
     },
@@ -167,7 +167,7 @@ export function jsonLd(pathname: string): Record<string, unknown> {
       operatingSystem: "Web",
       isAccessibleForFree: true,
       offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-      inLanguage: [...SUPPORTED_LOCALES],
+      inLanguage: SUPPORTED_LOCALES.map(htmlLang),
       description: seo.description,
       url,
     });

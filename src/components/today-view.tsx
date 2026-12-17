@@ -14,14 +14,13 @@ import { useLocale, useTranslations } from "next-intl";
 import { useDayline, useTodayModel } from "@/components/app-provider";
 import { CalendarStaleNotice } from "@/components/calendar-sync";
 import { EveningClose } from "@/components/evening-close";
-import { DaylineIcon } from "@/components/icons";
 import { QuickCapture } from "@/components/quick-capture";
 import { StickyNote } from "@/components/sticky-note";
 import { TaskChip } from "@/components/task-chip";
 import { Timeline } from "@/components/timeline";
 import { TodayRail } from "@/components/today-rail";
 import { TodaySummary } from "@/components/today-summary";
-import { canMoveItem, cueForToday, showsCalendarIcon } from "@/domains/planning/time-kinds";
+import { canMoveItem } from "@/domains/planning/time-kinds";
 import { formatClock } from "@/lib/dates";
 import { isTask } from "@/lib/types";
 
@@ -42,20 +41,17 @@ export function TodayView() {
     tomorrowAll,
     dismissNotice,
     schedule,
-    place,
     doc,
     reflow,
     opened,
     acceptReflow,
     keepReflow,
     acceptOpened,
-    addPrep,
   } = useDayline();
   const model = useTodayModel();
   const [planning, setPlanning] = useState(false);
   const [dayClosed, setDayClosed] = useState(false);
   const [dismissedUndoAt, setDismissedUndoAt] = useState<string | null>(null);
-  const [prepSkipped, setPrepSkipped] = useState<string | null>(null);
   const dateLabel = now.toLocaleDateString(locale, {
     weekday: "long",
     month: "long",
@@ -98,7 +94,7 @@ export function TodayView() {
     <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={onDragEnd}>
       <div
         className={`lg:grid lg:items-start lg:gap-10 ${
-          model.unscheduled.length > 0 || model.pinned.length > 0 || projectName
+          model.pinned.length > 0 || projectName
             ? "lg:grid-cols-[minmax(0,46rem)_20rem]"
             : "lg:grid-cols-[minmax(0,46rem)]"
         }`}
@@ -114,16 +110,6 @@ export function TodayView() {
                 {dateLabel}
               </h1>
             </div>
-            <div className="flex items-center gap-1">
-              <button
-                type="button"
-                className="pill pill-soft inline-flex gap-1.5"
-                onClick={() => setPlanning(true)}
-              >
-                <DaylineIcon name="plan" className="h-4 w-4" />
-                {common("actions.planMyDay")}
-              </button>
-            </div>
           </header>
           <CalendarStaleNotice />
 
@@ -132,6 +118,34 @@ export function TodayView() {
           </div>
 
           <QuickCapture />
+
+          {!evening && model.unscheduled.length > 0 ? (
+            <section>
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <h2 className="type-heading">
+                  {t("unscheduled")}
+                  <span className="ms-2 type-caption">{model.unscheduled.length}</span>
+                </h2>
+                <button
+                  type="button"
+                  className="pill pill-now"
+                  onClick={() => {
+                    planDay();
+                    setPlanning(false);
+                  }}
+                >
+                  {common("actions.planMyDay")}
+                </button>
+              </div>
+              <ul className="space-y-1">
+                {model.unscheduled.map((task) => (
+                  <li key={task.id}>
+                    <TaskChip task={task} onStart={() => start(task.id)} />
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
 
           {reflow?.reflow ? (
             <div className="rounded-[1.05rem] bg-paper-raised p-4" role="status">
@@ -151,29 +165,6 @@ export function TodayView() {
               </div>
             </div>
           ) : null}
-
-          {(() => {
-            const upcoming = model.events.find(
-              (event) => showsCalendarIcon(event) && new Date(event.end).getTime() > now.getTime(),
-            );
-            if (!upcoming || prepSkipped === upcoming.id) return null;
-            const prepared = doc.items.some((item) => isTask(item) && item.title === `Prepare: ${upcoming.title}`);
-            if (prepared) return null;
-            return (
-              <div className="rounded-[1.05rem] bg-paper-raised p-4">
-                <p className="type-title">{upcoming.title}</p>
-                <p className="mt-1 text-[15px]">{t("prepAsk")}</p>
-                <div className="mt-3 flex gap-2">
-                  <button type="button" className="pill pill-now" onClick={() => addPrep(upcoming.id)}>
-                    {t("addPrep")}
-                  </button>
-                  <button type="button" className="pill pill-muted" onClick={() => setPrepSkipped(upcoming.id)}>
-                    {t("prepSkip")}
-                  </button>
-                </div>
-              </div>
-            );
-          })()}
 
           {opened ? (
             <div className="rounded-[1.05rem] bg-paper-raised p-4" role="status">
@@ -199,9 +190,6 @@ export function TodayView() {
                 }}
               >
                 {common("actions.acceptPlan")}
-              </button>
-              <button type="button" className="pill pill-muted" onClick={() => setPlanning(true)}>
-                {common("actions.change")}
               </button>
               <button type="button" className="pill pill-muted" onClick={() => setPlanning(false)}>
                 {common("actions.cancel")}
@@ -239,28 +227,6 @@ export function TodayView() {
             />
           ) : null}
 
-          {!evening ? (
-            <section className="lg:hidden">
-              <h2 className="type-heading mb-3">
-                {t("unscheduled")}
-                {model.unscheduled.length > 0 ? (
-                  <span className="ms-2 type-caption">{model.unscheduled.length}</span>
-                ) : null}
-              </h2>
-              {model.unscheduled.length === 0 ? (
-                <p className="type-caption">{t("emptyUnscheduled")}</p>
-              ) : (
-                <ul className="space-y-1">
-                  {model.unscheduled.map((task) => (
-                    <li key={task.id}>
-                      <TaskChip task={task} onStart={() => start(task.id)} />
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </section>
-          ) : null}
-
           {model.pinned.length > 0 ? (
             <section className="lg:hidden">
               <h2 className="type-heading mb-3">{t("pinnedNotes")}</h2>
@@ -280,13 +246,11 @@ export function TodayView() {
 
           <TodayRail
           snapshot={model.snapshot}
-          unscheduled={model.unscheduled}
+          unscheduled={[]}
           pinned={model.pinned}
           running={model.running}
           projectName={projectName}
-          placeCue={cueForToday(doc, now)}
           hideStart={evening}
-          onPlace={(cue) => place(cue.proposal)}
           onStart={start}
           onConvert={noteToTask}
           onPin={(id) => pin(id, false)}

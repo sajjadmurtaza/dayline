@@ -14,6 +14,7 @@ export function MoreView() {
   return (
     <div className="space-y-4">
       <PageTitle>{t("title")}</PageTitle>
+      <p className="max-w-xl text-[15px] text-ink/75">{t("intro")}</p>
       <LanguageSwitcher />
       <div className="flex flex-col gap-1">
         <Link href="/calendars" className="flex min-h-12 items-center px-1 text-sm">

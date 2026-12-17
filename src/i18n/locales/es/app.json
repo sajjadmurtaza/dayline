@@ -1,7 +1,7 @@
 {
   "today": {
     "title": "Hoy",
-    "unscheduled": "Sin hora",
+    "unscheduled": "Aún no en hoy",
     "pinnedNotes": "Fijado",
     "nextEvent": "Siguiente: {title} a las {time}",
     "freeBlock": "Mayor hueco libre: {start}–{end}",
@@ -26,7 +26,7 @@
     },
     "summaryNowTask": "Ahora: {title}",
     "summaryNowEvent": "Estás en {title} hasta las {time}",
-    "summaryNowFree": "Nada está programado en este momento.",
+    "summaryNowFree": "Día abierto. Añade algo, o descansa.",
     "summaryNext": "Siguiente: {title} a las {time}",
     "summaryNextNone": "No hay nada más programado hoy.",
     "summaryTimeUntil": "{minutes} minutos hasta {title}",
@@ -54,7 +54,7 @@
     "reserved": "Reservado",
     "takenLine": "Esos horarios están ocupados. El resto del día es tuyo.",
     "yoursToday": "Hoy tienes {minutes} min",
-    "placeIt": "Ponlo aquí",
+    "placeIt": "Ponerlo en hoy",
     "useThis": "Usar este hueco",
     "leaveEverything": "Dejarlo como está",
     "placementFits": "{title} cabe aquí. Ganas {minutes} minutos.",
@@ -78,20 +78,22 @@
     "refreshFeed": "Actualizar la fuente",
     "importUpdated": "Importar un archivo más reciente",
     "removeImported": "Quitar el calendario importado",
-    "locationLabel": "Lugar"
+    "locationLabel": "Lugar",
+    "sampleDay": "Este es un día de ejemplo para probar el camino. Empieza lo que esté listo, o añade algo tuyo.",
+    "dismissSample": "Entendido"
   },
   "capture": {
-    "placeholder": "Escribe aquí lo que tengas en la cabeza.",
-    "hint": "Tarea, evento, nota, idea, recordatorio — un solo lugar.",
+    "placeholder": "¿Qué tienes en mente?",
+    "hint": "Añádelo. Puedes encajarlo en el día cuando estés listo.",
     "classifiedAs": "Parece {kind}",
     "uncertainTime": "Hora no definida",
     "suggestedEstimate": "Estimación sugerida: ~{minutes} min",
-    "confirm": "Colocar esto"
+    "confirm": "Añadir"
   },
   "inbox": {
     "title": "Bandeja",
-    "empty": "La bandeja está vacía. Captura algo desde Hoy cuando aparezca.",
-    "dropHint": "Colócalo en Hoy para programarlo."
+    "empty": "Nada en espera. Captura desde Hoy.",
+    "dropHint": "Aún no están en hoy. Empieza uno, o pulsa Encajar en hoy."
   },
   "upcoming": {
     "title": "Próximo",
@@ -186,7 +188,8 @@
     "stayWithThis": "Quédate con esto. Libre hasta las {time}.",
     "stayWithThisOpen": "Quédate con esto.",
     "stillWantThis": "¿Todavía lo quieres para hoy?",
-    "name": "Daymark"
+    "name": "Daymark",
+    "readNowNext": "Lee ahora y lo siguiente. Empieza eso, o apunta lo que acaba de aparecer."
   },
   "notices": {
     "conflict": "Estas dos cosas se solapan. ¿Quieres ver algunas opciones?",
@@ -201,7 +204,8 @@
     "dismiss": "Ocultar"
   },
   "more": {
-    "title": "Más"
+    "title": "Más",
+    "intro": "Idioma, calendarios y herramientas extra. Restablece la demo para un día de ejemplo nuevo."
   },
   "emptyDay": "Tu día está abierto. Captura lo primero que tengas en mente.",
   "bookmarks": {

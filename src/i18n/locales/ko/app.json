@@ -1,7 +1,7 @@
 {
   "today": {
     "title": "오늘",
-    "unscheduled": "시간 미정",
+    "unscheduled": "아직 오늘에 없음",
     "pinnedNotes": "고정됨",
     "nextEvent": "다음: {time}의 {title}",
     "freeBlock": "가장 긴 빈 시간: {start}–{end}",
@@ -26,7 +26,7 @@
     },
     "summaryNowTask": "지금: {title}",
     "summaryNowEvent": "{time}까지 {title} 중입니다",
-    "summaryNowFree": "지금은 예정된 것이 없습니다.",
+    "summaryNowFree": "빈 하루입니다. 무언가를 넣거나, 쉬세요.",
     "summaryNext": "다음: {time}의 {title}",
     "summaryNextNone": "오늘 더 이상 예정된 것이 없습니다.",
     "summaryTimeUntil": "{title}까지 {minutes}분",
@@ -54,7 +54,7 @@
     "reserved": "잡아 둠",
     "takenLine": "이 시간은 차 있습니다. 나머지 오늘은 당신 것입니다.",
     "yoursToday": "오늘 {minutes}분이 비어 있습니다",
-    "placeIt": "여기에 두기",
+    "placeIt": "오늘에 넣기",
     "useThis": "이 시간 쓰기",
     "leaveEverything": "그대로 두기",
     "placementFits": "{title}이(가) 여기에 맞습니다. {minutes}분이 생겼습니다.",
@@ -78,20 +78,22 @@
     "refreshFeed": "피드 새로고침",
     "importUpdated": "새 파일 가져오기",
     "removeImported": "가져온 캘린더 제거",
-    "locationLabel": "장소"
+    "locationLabel": "장소",
+    "sampleDay": "경로를 써 보라고 넣은 예시 하루입니다. 준비된 일을 시작하거나, 내 일을 넣으세요.",
+    "dismissSample": "알겠어요"
   },
   "capture": {
-    "placeholder": "떠오르는 것을 여기에 적으세요.",
-    "hint": "할 일, 일정, 메모, 아이디어, 알림 — 한곳이면 됩니다.",
+    "placeholder": "지금 떠오르는 것은?",
+    "hint": "추가하세요. 준비되면 오늘에 맞출 수 있습니다.",
     "classifiedAs": "{kind}처럼 보입니다",
     "uncertainTime": "시간이 정해지지 않음",
     "suggestedEstimate": "제안된 예상: 약 {minutes}분",
-    "confirm": "여기에 두기"
+    "confirm": "추가"
   },
   "inbox": {
     "title": "수신함",
-    "empty": "수신함이 비어 있습니다. 생각이 나면 오늘에서 담아 주세요.",
-    "dropHint": "오늘에 놓아 일정을 잡으세요."
+    "empty": "대기 중인 것이 없습니다. 오늘에서 적으세요.",
+    "dropHint": "아직 오늘에 없습니다. 하나를 시작하거나, 오늘에서 오늘에 맞추기를 누르세요."
   },
   "upcoming": {
     "title": "다가오는 일",
@@ -186,7 +188,8 @@
     "stayWithThis": "여기에 머물러 보세요. {time}까지 비어 있습니다.",
     "stayWithThisOpen": "여기에 머물러 보세요.",
     "stillWantThis": "오늘 아직 하고 싶나요?",
-    "name": "Daymark"
+    "name": "Daymark",
+    "readNowNext": "지금과 다음을 보세요. 그걸 시작하거나, 방금 떠오른 것을 넣으세요."
   },
   "notices": {
     "conflict": "이 두 가지가 겹칩니다. 몇 가지 선택을 볼까요?",
@@ -201,7 +204,8 @@
     "dismiss": "숨기기"
   },
   "more": {
-    "title": "더보기"
+    "title": "더보기",
+    "intro": "언어, 캘린더, 기타 도구. 새 예시 하루가 필요하면 데모를 초기화하세요."
   },
   "emptyDay": "오늘이 열려 있습니다. 머릿속에 있는 첫 번째 것을 담아 보세요.",
   "bookmarks": {

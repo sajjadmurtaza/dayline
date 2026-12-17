@@ -1,7 +1,7 @@
 {
   "today": {
     "title": "今日",
-    "unscheduled": "時刻未定",
+    "unscheduled": "今日には未配置",
     "pinnedNotes": "ピン留め",
     "nextEvent": "次: {time} の {title}",
     "freeBlock": "いちばん長い空き: {start}–{end}",
@@ -26,7 +26,7 @@
     },
     "summaryNowTask": "いま: {title}",
     "summaryNowEvent": "{time} まで {title} の最中です",
-    "summaryNowFree": "いま予定されているものはありません。",
+    "summaryNowFree": "空きの一日。何かを足すか、休んでください。",
     "summaryNext": "次: {time} の {title}",
     "summaryNextNone": "今日はほかに予定はありません。",
     "summaryTimeUntil": "{title} まで {minutes} 分",
@@ -54,7 +54,7 @@
     "reserved": "確保済み",
     "takenLine": "この時間は埋まっています。残りの今日はあなたのです。",
     "yoursToday": "今日あいているのは {minutes} 分",
-    "placeIt": "ここに置く",
+    "placeIt": "今日に入れる",
     "useThis": "この時間を使う",
     "leaveEverything": "このままにする",
     "placementFits": "{title} はここに入ります。{minutes} 分できます。",
@@ -78,20 +78,22 @@
     "refreshFeed": "配信を更新",
     "importUpdated": "新しいファイルを読み込む",
     "removeImported": "読み込んだカレンダーを外す",
-    "locationLabel": "場所"
+    "locationLabel": "場所",
+    "sampleDay": "試し用の一日です。準備できたことから始めるか、自分の予定を足してください。",
+    "dismissSample": "わかった"
   },
   "capture": {
-    "placeholder": "頭にあることを、ここに書いてください。",
-    "hint": "タスク、予定、メモ、アイデア、リマインダー — ひとつの場所に。",
+    "placeholder": "いま頭にあることは？",
+    "hint": "追加してください。準備できたら今日に収められます。",
     "classifiedAs": "{kind} のようです",
     "uncertainTime": "時刻は未設定",
     "suggestedEstimate": "提案する見積もり: 約 {minutes} 分",
-    "confirm": "ここに置く"
+    "confirm": "追加"
   },
   "inbox": {
     "title": "受信箱",
-    "empty": "受信箱は空です。浮かんだら今日から取り込んでください。",
-    "dropHint": "今日に置いて予定を決めます。"
+    "empty": "待ちはありません。今日から追加してください。",
+    "dropHint": "まだ今日に入っていません。始めるか、今日で「今日に収める」を押してください。"
   },
   "upcoming": {
     "title": "これから",
@@ -186,7 +188,8 @@
     "stayWithThis": "これに集中して。{time} まで空いています。",
     "stayWithThisOpen": "これに集中して。",
     "stillWantThis": "今日まだやりたいですか？",
-    "name": "Daymark"
+    "name": "Daymark",
+    "readNowNext": "いまと次を見て、そこから始めるか、浮かんだことを書いてください。"
   },
   "notices": {
     "conflict": "この2つが重なっています。選択肢を見ますか？",
@@ -201,7 +204,8 @@
     "dismiss": "閉じる"
   },
   "more": {
-    "title": "その他"
+    "title": "その他",
+    "intro": "言語、カレンダー、その他の道具。新しい見本の一日が欲しければデモをリセット。"
   },
   "emptyDay": "今日は空いています。頭に浮かんだ最初のものを取り込んでください。",
   "bookmarks": {

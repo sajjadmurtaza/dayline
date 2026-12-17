@@ -7,7 +7,6 @@ import { TaskChip } from "@/components/task-chip";
 import { formatClock } from "@/lib/dates";
 import type { Note, Task } from "@/lib/types";
 import type { DaySnapshot } from "@/domains/planning/day-view";
-import type { PlacementCue } from "@/domains/planning/time-kinds";
 
 export function TodayRail({
   snapshot,
@@ -15,9 +14,7 @@ export function TodayRail({
   pinned,
   running,
   projectName,
-  placeCue = null,
   hideStart = false,
-  onPlace,
   onStart,
   onConvert,
   onPin,
@@ -30,9 +27,7 @@ export function TodayRail({
   pinned: Note[];
   running: Task | null;
   projectName: string | null;
-  placeCue?: PlacementCue | null;
   hideStart?: boolean;
-  onPlace?: (cue: PlacementCue) => void;
   onStart: (id: string) => void;
   onConvert: (id: string) => void;
   onPin: (id: string) => void;
@@ -60,11 +55,6 @@ export function TodayRail({
     companionNode = { state: "curious", message: companion("stillWantThis") };
   } else if (snapshot.showEveningClose) {
     companionNode = null;
-  } else if (placeCue) {
-    companionNode = {
-      state: "thinking",
-      message: t("placementFits", { title: placeCue.task.title, minutes: placeCue.minutes }),
-    };
   }
 
   const place = hideStart ? [] : unscheduled;
@@ -83,13 +73,6 @@ export function TodayRail({
               label={companion("label")}
               name={companion("name")}
             />
-            {placeCue && onPlace ? (
-              <div className="ps-12">
-                <button type="button" className="pill pill-now" onClick={() => onPlace(placeCue)}>
-                  {t("placeIt")}
-                </button>
-              </div>
-            ) : null}
             {snapshot.notice?.kind === "unresolved" && snapshot.notice.itemId ? (
               <div className="flex flex-wrap gap-1 ps-12">
                 {onFindTime ? (

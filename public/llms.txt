@@ -1,0 +1,25 @@
+# Dayline
+
+> A personal daily operating system. One place for what to do, when it happens, what is happening now, and what comes next.
+
+Crawlable marketing HTML with locale-prefixed URLs. No accounts — data stays in the browser.
+
+## Product facts
+
+- Events = committed time; tasks need a place; notes hold context
+- Planning fits pieces around the calendar without taking control
+- No scores, streaks, or shame copy
+
+## Languages (14)
+
+en, ar, ur, ja, de, fr, hi, bn, tr, es, id, ko, zh, ru — URLs: `/{locale}`
+
+## Primary URLs
+
+- /en
+- /en/upcoming
+- /en/calendar
+- /sitemap.xml
+- /robots.txt
+
+Replace `/en` with any supported locale for the same paths.
