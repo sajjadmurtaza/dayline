@@ -1,0 +1,4 @@
+# Dayline
+Site: personal day planner
+Languages: see llms.txt / sitemap locales
+Note: Independent productivity product.

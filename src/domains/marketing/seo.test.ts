@@ -159,3 +159,15 @@ describe("keyword packs", () => {
     }
   });
 });
+
+describe("AEO discovery", () => {
+  it("configures Link headers for llms.txt", async () => {
+    const { readFileSync, existsSync } = await import("node:fs");
+    const { join } = await import("node:path");
+    const nextConfig = readFileSync(join(process.cwd(), "next.config.ts"), "utf8");
+    expect(nextConfig).toMatch(/rel="describedby"/);
+    expect(nextConfig).toMatch(/\/llms\.txt/);
+    expect(existsSync(join(process.cwd(), "src/app/apple-icon.tsx"))).toBe(true);
+    expect(existsSync(join(process.cwd(), "public/humans.txt"))).toBe(true);
+  });
+});
